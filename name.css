@@ -1,0 +1,365 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.5rem;
+    font-family: sans-serif;
+}
+
+.hero {
+    height: 80vh;
+    padding: 8rem 15rem;
+    background-image: url("./images/desktop/image-hero.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12rem;
+}
+
+.heroic ul {
+    list-style: none;
+    column-gap: 4rem;
+    display: flex;
+
+}
+
+.heroic ul li a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.heroic ul li a:hover {
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid;
+    transition: all 0.1s ease;
+}
+
+.menu--button {
+    background-color: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+}
+
+.heading {
+    max-width: 55rem;
+    color: white;
+    font-size: 5rem;
+    padding: 2rem;
+    font-weight: 180;
+    line-height: 6rem;
+    border: 1px solid;
+}
+
+.heading--2 {
+    display: flex;
+    align-items: end;
+    padding: 15rem;
+}
+
+.paragraph {
+    width: 60%;
+}
+
+.paragraph img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.divide {
+    width: 50%;
+    padding: 8rem 0 0 8rem;
+    margin-left: -20rem;
+    background-color: white;
+}
+
+.divide h2 {
+    font-size: 5rem;
+    font-weight: 200;
+    margin-bottom: 3rem;
+}
+
+.divide p {
+    font-size: 2rem;
+    color: grey;
+    line-height: 3rem;
+}
+
+.creations {
+    padding: 0 12rem 12rem;
+}
+
+.mobile--image {
+    display: none;
+}
+
+.divide-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+
+.divide-2 h2 {
+    font-size: 7rem;
+    font-weight: 200;
+}
+
+.divide-2 a,
+.second-btn a {
+    font-size: 2rem;
+    text-decoration: none;
+    border: 1px solid;
+    color: black;
+    padding: 1rem 4rem;
+    display: inline-block;
+}
+
+.divide-2 a {
+    display: inline-block;
+}
+
+.divide-2 a:hover {
+    background-color: black;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.second-btn a {
+    display: none;
+}
+
+.second-btn a:hover {
+    background-color: black;
+    transition: all 0.1s ease;
+}
+
+.divide--2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    padding: 0 2rem 5rem;
+}
+
+.divide--2 article {
+    position: relative;
+    height: 70rem;
+    cursor: pointer;
+}
+
+.divide--2 article:hover {
+    opacity: 0.2;
+}
+
+/* .divide--2 article h3 {
+    color: white;
+    position: absolute;
+    /* opacity: 5;
+    margin-top: 60rem;
+    font-size: 30px;
+    width: 250px;
+    outline: auto;
+} */
+.divide--2 article img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.divide--2 article h3 {
+    position: absolute;
+    bottom: 0;
+    color: white;
+    padding: 0 0 5rem 5rem;
+    font-size: 4rem;
+    font-weight: 200;
+    width: 30rem;
+}
+
+footer {
+    background-color: black;
+    padding: 5rem 15rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer nav ul {
+    list-style: none;
+    display: flex;
+    column-gap: 4rem;
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-top: 3rem;
+}
+
+footer nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer nav ul li a:hover {
+    border-bottom: 2px solid;
+    padding-bottom: 0.4rem;
+    transition: all 0.1s ease;
+}
+
+.moving--2 {
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    column-gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.moving--2 li a {
+    text-decoration: none;
+}
+
+.moving--2 li a:hover {
+    border-bottom: 2px solid;
+    padding-bottom: 0.4rem;
+    transition: all 0.1s ease;
+    color: white;
+}
+
+.moving-1 {
+    color: grey;
+    font-size: 1.6rem;
+    font-weight: 500;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 2.4rem 1.6rem;
+    }
+
+    .heroic {
+        display: none;
+    }
+
+    .menu--button {
+        display: block;
+        background: transparent;
+    }
+
+    .heading {
+        font-size: 4.4rem;
+        padding: 2rem;
+        line-height: 4.5rem;
+        border: 1px solid;
+    }
+
+    .heading--2 {
+        padding: 15rem 1.6rem;
+        flex-direction: column;
+        column-gap: 5rem;
+
+    }
+
+    .paragraph {
+        width: 100%;
+        padding-bottom: 6rem;
+    }
+
+    .divide {
+        width: 100%;
+        padding: 0;
+        margin-left: 0;
+        text-align: center;
+        padding: 0 2rem;
+    }
+
+    .divide h2 {
+        font-size: 3.7rem;
+        margin-bottom: 2rem;
+    }
+
+    .divide p {
+        font-size: 1.6rem;
+        line-height: 3rem;
+    }
+
+    .creations {
+        padding: 0 1.6rem 10rem;
+    } 
+
+    .divide--2 {
+        grid-template-columns: 1fr;
+    }
+
+    .desktop--image {
+        display: none;
+    }
+
+    .mobile--image {
+        display: block;
+    }
+
+    .divide-2 {
+        justify-content: center;
+    }
+
+    .divide-2 h2 {
+        font-size: 3.7rem;
+    }
+
+    .divide-2 a {
+        display: none;
+    }
+
+    .second-btn {
+        text-align: center;
+        padding: 2rem 0 6rem 0;
+    }
+
+    .second-btn a {
+        display: inline-block;
+    }
+
+    .divide--2 article {
+        height: 20rem;
+    }
+
+    .divide--2 article h3 {
+        font-size: 2.7rem;
+        padding: 2rem;
+        width: 20rem;
+    }
+
+    footer {
+        padding: 5rem 1.6rem;
+        flex-direction: column;
+        text-align: center;
+        row-gap: 5rem;
+    }
+
+    footer nav ul {
+        flex-direction: column;
+        row-gap: 2.3rem;
+    }
+
+    .moving--2 {
+        justify-content: center;
+    }
+
+    .moving-1 {
+        text-align: center;
+    }
+}
